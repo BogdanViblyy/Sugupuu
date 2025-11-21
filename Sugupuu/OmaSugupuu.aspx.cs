@@ -4,16 +4,14 @@ using System.Web.UI;
 using System.Xml;
 using System.Xml.Xsl;
 
-namespace XmlXsltAspNet
+namespace YourNamespace
 {
     public partial class OmaSugupuu : Page
     {
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
-            {
                 RenderXslt();
-            }
         }
 
         private void RenderXslt()
@@ -25,15 +23,14 @@ namespace XmlXsltAspNet
             xslt.Load(xsltPath);
 
             var args = new XsltArgumentList();
-            args.AddParam("currentYear", string.Empty, DateTime.Now.Year);
-            // letter param (vaikimisi 'a') – võib jätta vaikimisi
+            args.AddParam("currentYear", "", DateTime.Now.Year);
 
-            using (var stringWriter = new StringWriter())
-            using (var xmlWriter = XmlWriter.Create(stringWriter))
-            using (var xmlReader = XmlReader.Create(xmlPath))
+            using (var sw = new StringWriter())
+            using (var xw = XmlWriter.Create(sw))
+            using (var xr = XmlReader.Create(xmlPath))
             {
-                xslt.Transform(xmlReader, args, xmlWriter);
-                LiteralOutput.Text = stringWriter.ToString();
+                xslt.Transform(xr, args, xw);
+                LiteralOutput.Text = sw.ToString();
             }
         }
     }

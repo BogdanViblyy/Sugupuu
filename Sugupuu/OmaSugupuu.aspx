@@ -1,5 +1,5 @@
 ﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="OmaSugupuu.aspx.cs"
-    Inherits="XmlXsltAspNet.OmaSugupuu" %>
+    Inherits="YourNamespace.OmaSugupuu" %>
 
 <!DOCTYPE html>
 <html lang="et">

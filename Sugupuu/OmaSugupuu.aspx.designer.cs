@@ -7,7 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace XmlXsltAspNet
+namespace YourNamespace
 {
 
 
