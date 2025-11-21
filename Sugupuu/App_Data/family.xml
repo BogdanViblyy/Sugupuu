@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<family>
+	<person name="Vanaema" birthYear="1950" elukoht="Tallinn">
+		<person name="Ema" birthYear="1975" elukoht="Tallinn">
+			<person name="Mina" birthYear="2004" elukoht="Tallinn"/>
+			<person name="Vend" birthYear="2006" elukoht="Tartu"/>
+		</person>
+		<person name="Tädi" birthYear="1978" elukoht="Tartu">
+			<person name="Nõbu" birthYear="2008" elukoht="Tartu"/>
+		</person>
+	</person>
+</family>

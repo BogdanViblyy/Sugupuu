@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<family>
+	<person name="Elizabeth II" birthYear="1926">
+		<person name="Charles III" birthYear="1948">
+			<person name="William" birthYear="1982">
+				<person name="George" birthYear="2013"/>
+				<person name="Charlotte" birthYear="2015"/>
+				<person name="Louis" birthYear="2018"/>
+			</person>
+			<person name="Harry" birthYear="1984">
+				<person name="Archie" birthYear="2019"/>
+				<person name="Lilibet" birthYear="2021"/>
+			</person>
+		</person>
+
+		<person name="Anne" birthYear="1950"/>
+		<person name="Andrew" birthYear="1960"/>
+		<person name="Edward" birthYear="1964"/>
+	</person>
+</family>
